@@ -1,17 +1,17 @@
 # Useful links
 
-Test telegram bot: https://t.me/HelpmateRobot
-Deploy description: https://grammy.dev/hosting/supabase.html
-Supabase CLI setup: https://supabase.com/docs/guides/cli
-Migrations setup: https://supabase.com/docs/guides/getting-started/local-development
-Migrate DB: https://dev.to/sruhleder/how-to-migrate-supabase-databases-with-flyway-github-actions-2ani
+* Test telegram bot: https://t.me/HelpmateRobot
+* Deploy description: https://grammy.dev/hosting/supabase.html
+* Supabase CLI setup: https://supabase.com/docs/guides/cli
+* Migrations setup: https://supabase.com/docs/guides/getting-started/local-development
+* Migrate DB: https://dev.to/sruhleder/how-to-migrate-supabase-databases-with-flyway-github-actions-2ani
 
 # Supabase project setup
 
-supabase login
-supabase link --project-ref cxopfnqvgblflivwrubv
-supabase secrets set --env-file ./.env
-supabase secrets list
+* supabase login
+* supabase link --project-ref cxopfnqvgblflivwrubv
+* supabase secrets set --env-file ./.env
+* supabase secrets list
 
 ### After supabase init goto:
 https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/setWebhook?url=https://cxopfnqvgblflivwrubv.functions.supabase.co/helpmate-bot?secret=cxopfnqvgblflivwrubv
