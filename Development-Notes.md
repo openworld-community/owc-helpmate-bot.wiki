@@ -1,4 +1,4 @@
-# В проекте используется технологии и сервисы
+# В проекте используются технологии и сервисы
 
 1. [Supabase](https://supabase.com) (как замена Google Firebase) - сервис с доступом к БД PostgreSQL, исполняемым функциям (Serverless Edge Functions) и хранилищу файлов (аналог AWS S3)
 2. [Deno](https://deno.com/runtime) (аналог Node.js) - среда выполнения Serverless Edge Functions
