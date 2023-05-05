@@ -15,6 +15,7 @@
 * Migrations setup: https://supabase.com/docs/guides/getting-started/local-development
 * Migrate DB: https://dev.to/sruhleder/how-to-migrate-supabase-databases-with-flyway-github-actions-2ani
 * Telegram Web Apps for Bots: https://core.telegram.org/bots/webapps
+* Telegram Bot Web App Example: https://github.com/revenkroz/telegram-web-app-bot-example
 
 ## Supabase project setup
 
