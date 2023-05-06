@@ -16,6 +16,9 @@
 * Migrate DB: https://dev.to/sruhleder/how-to-migrate-supabase-databases-with-flyway-github-actions-2ani
 * Telegram Web Apps for Bots: https://core.telegram.org/bots/webapps
 * Telegram Bot Web App Example: https://github.com/revenkroz/telegram-web-app-bot-example
+* Telegram Web App with React and Next.js: https://dev.to/bitofuniverse/telegram-web-app-with-react-and-nextjs-440i
+* Telegram Web App bot - разбор и аспекты безопасности: https://krasovs.ky/2022/06/14/telegram-web-apps.html
+* Разработка веб-приложения в Telegram: https://selectel.ru/blog/tutorials/telegram-bot-like-internet-shop/
 
 ## Supabase project setup
 
